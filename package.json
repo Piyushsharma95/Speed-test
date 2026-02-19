@@ -1,0 +1,14 @@
+{
+    "name": "speedy-metrics-monorepo",
+    "version": "1.0.0",
+    "description": "Premium Web Performance Platform",
+    "scripts": {
+        "install:all": "npm install && cd frontend && npm install && cd ../server && npm install",
+        "dev:frontend": "cd frontend && npm run dev",
+        "dev:server": "cd server && node index.mjs",
+        "dev": "npx concurrently \"npm run dev:server\" \"npm run dev:frontend\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
